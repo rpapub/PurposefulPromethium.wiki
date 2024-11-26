@@ -17,6 +17,11 @@ In this process two user accounts are used
 
 In its version v1 the project is legacy code as written 2016-2018, it was also wrapped by a REFramework version from that time.
 
+## Screenrecording
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/W9lbvFTPgbE/0.jpg)](https://youtu.be/W9lbvFTPgbE)
+
+
 ## Process Diagram
 
 Here is an architectural diagram illustrating the legacy setup:
